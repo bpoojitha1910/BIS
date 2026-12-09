@@ -1,0 +1,4 @@
+Design and implement a Gene Expression Algorithm to reconstruct a hidden target character string ("HELLO WORLD") of fixed length L from a search space of  possible combinations. 
+Candidate solutions must be encoded as numerical genotypes (lists of integer indices) and translated into readable string phenotypes via a gene expression mapping function.
+Using only a positional character-matching fitness score (without revealing which specific characters are correct), 
+evolve an initial population of random sequences through tournament selection, one-point crossover, and random point mutation until the exact target phrase is discovered.
